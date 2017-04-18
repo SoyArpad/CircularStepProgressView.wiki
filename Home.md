@@ -2,8 +2,8 @@
 
 ## A progress view with custom steps
 
-![CircularStepProgressView](http://imgur.com/a/hwrYT)
+![CircularStepProgressView](https://preview.ibb.co/iTqumQ/CSProgress_View.png)
 
 ## Install with CocoaPods
 
-    `pod 'CircularStepProgressView'`
+    pod 'CircularStepProgressView'
